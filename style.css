@@ -1,0 +1,9 @@
+/*classes e ids para estilização*/
+body{
+    background-color: rgb(8, 61, 3);
+    text-align: center;
+}
+p{
+    color:rgb(8, 61, 3);
+    font-size: 20px;
+}
